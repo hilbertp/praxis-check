@@ -1,0 +1,6 @@
+# Interne Projekt-Doku & lokale Tool-Konfiguration (nicht veröffentlichen)
+PRODUCT.md
+DESIGN.md
+.impeccable/
+.claude/
+.DS_Store
